@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "title": "JavaScript Basics",
+    "author": "David",
+    "image": "https://covers.openlibrary.org/b/id/8091016-L.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Node.js Guide",
+    "author": "John",
+    "image": "https://covers.openlibrary.org/b/id/10523338-L.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Express in Action",
+    "author": "Sam",
+    "image": "https://covers.openlibrary.org/b/id/10594765-L.jpg"
+  }
+]
